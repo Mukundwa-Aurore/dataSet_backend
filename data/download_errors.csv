@@ -1,0 +1,450 @@
+word,video_id,url,error
+book,69241,http://aslbricks.org/New/ASL-Videos/book.mp4,non_youtube_source
+book,65225,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/BO/BOOK-418.mp4,non_youtube_source
+book,68208,https://www.youtube.com/watch?v=1QOYOZ3g-aY,[0;31mERROR:[0m [youtube] 1QOYOZ3g-aY: Video unavailable
+book,07085,http://www.aslpro.com/main/b/book_english_grammar.swf,non_youtube_source
+book,07086,http://www.aslpro.com/main/b/book_geography.swf,non_youtube_source
+book,07087,http://www.aslpro.com/main/b/book_geometry.swf,non_youtube_source
+book,07069,https://signstock.blob.core.windows.net/signschool/videos/SignSchool%20Book.mp4,non_youtube_source
+book,07088,http://www.aslpro.com/main/b/book_history.swf,non_youtube_source
+book,07089,http://www.aslpro.com/main/b/book_law.swf,non_youtube_source
+book,07090,http://www.aslpro.com/main/b/book_literature.swf,non_youtube_source
+book,07091,http://www.aslpro.com/main/b/book_math.swf,non_youtube_source
+book,07092,http://www.aslpro.com/main/b/book_medicine.swf,non_youtube_source
+book,07093,http://www.aslpro.com/main/b/book_music.swf,non_youtube_source
+book,07068,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/book.mp4,non_youtube_source
+book,07094,http://www.aslpro.com/main/b/book_photography.swf,non_youtube_source
+book,07095,http://www.aslpro.com/main/b/book_science.swf,non_youtube_source
+book,07096,http://www.aslpro.com/main/b/book_spelling.swf,non_youtube_source
+book,07097,http://www.aslpro.com/main/b/book.swf,non_youtube_source
+book,07070,https://media.asldeafined.com/vocabulary/1466684225.687.mp4,non_youtube_source
+book,07098,http://www.aslpro.com/main/b/book_trigonometry.swf,non_youtube_source
+book,07099,http://www.aslsearch.com/signs/videos/book.mp4,non_youtube_source
+book,07071,https://www.handspeak.com/word/b/book2.mp4,non_youtube_source
+book,07072,https://www.handspeak.com/word/b/book.mp4,non_youtube_source
+book,07073,https://www.handspeak.com/word/b/books-pile.mp4,non_youtube_source
+book,67424,https://youtu.be/3-GrhsVs830,[0;31mERROR:[0m [youtube] 3-GrhsVs830: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+book,07074,https://www.signingsavvy.com/signs/mp4/14/14326.mp4,non_youtube_source
+book,07076,https://www.youtube.com/watch?v=XjWSfh50kAU,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+book,07077,http://www.aslpro.com/main/b/book_accounting.swf,non_youtube_source
+book,07078,http://www.aslpro.com/main/b/book_algebra.swf,non_youtube_source
+book,07079,http://www.aslpro.com/main/b/book_anatomy.swf,non_youtube_source
+book,07080,http://www.aslpro.com/main/b/book_art_history.swf,non_youtube_source
+book,07081,http://www.aslpro.com/main/b/book_art.swf,non_youtube_source
+book,07082,http://www.aslpro.com/main/b/book_business.swf,non_youtube_source
+book,07083,http://www.aslpro.com/main/b/book_chemistry.swf,non_youtube_source
+book,07084,http://www.aslpro.com/main/b/book_coloring.swf,non_youtube_source
+drink,69302,http://aslbricks.org/New/ASL-Videos/drink.mp4,non_youtube_source
+drink,65539,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/DR/DRINK-119.mp4,non_youtube_source
+drink,68538,https://www.youtube.com/watch?v=HZMTQJdBZ9g,[0;31mERROR:[0m [youtube] HZMTQJdBZ9g: Video unavailable
+drink,68660,https://www.youtube.com/watch?v=Lk2Vws8homw,[0;31mERROR:[0m [youtube] Lk2Vws8homw: Video unavailable
+drink,17726,https://www.youtube.com/watch?v=6gU3Ln98sWA,[0;31mERROR:[0m [youtube] 6gU3Ln98sWA: Video unavailable
+drink,17727,https://www.youtube.com/watch?v=Ddd2ZZNFhVI,[0;31mERROR:[0m [youtube] Ddd2ZZNFhVI: Video unavailable
+drink,17710,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/drink.mp4,non_youtube_source
+drink,17729,https://www.youtube.com/watch?v=i0opsQ2zB1Q,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+drink,17730,https://www.youtube.com/watch?v=k6cNmM9WgUs,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+drink,17731,https://www.youtube.com/watch?v=LqJM7wcUixQ,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+drink,17732,http://www.aslpro.com/main/d/drink.swf,non_youtube_source
+drink,17733,http://www.aslsearch.com/signs/videos/drink-alcohol.mp4,non_youtube_source
+drink,65540,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/DR/DRINK-120.mp4,non_youtube_source
+drink,17734,http://www.aslsearch.com/signs/videos/drink.mp4,non_youtube_source
+drink,17711,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Drink%20(correct)-0UzEF7ru0sQ.mp4,non_youtube_source
+drink,17712,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Drink-L6hHRIQzWBo.mp4,non_youtube_source
+drink,17713,https://media.asldeafined.com/vocabulary/1467773819.9825.mp4,non_youtube_source
+drink,17714,https://www.handspeak.com/word/d/drink2.mp4,non_youtube_source
+drink,17715,https://www.handspeak.com/word/d/drink-alcohol.mp4,non_youtube_source
+drink,17716,https://www.handspeak.com/word/d/drink-british.mp4,non_youtube_source
+drink,17717,https://www.handspeak.com/word/d/drink.mp4,non_youtube_source
+drink,17718,https://www.handspeak.com/word/d/drink-mug.mp4,non_youtube_source
+drink,17709,https://media.spreadthesign.com/video/mp4/13/153289.mp4,non_youtube_source
+drink,67594,https://youtu.be/yawcLQIhQiE,[0;31mERROR:[0m [youtube] yawcLQIhQiE: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+drink,17719,https://www.handspeak.com/word/d/drink-plu.mp4,non_youtube_source
+drink,17720,https://www.signingsavvy.com/signs/mp4/14/14885.mp4,non_youtube_source
+drink,17721,https://www.signingsavvy.com/signs/mp4/23/23388.mp4,non_youtube_source
+drink,17722,https://www.signingsavvy.com/signs/mp4/23/23388.mp4,non_youtube_source
+drink,17723,https://www.signingsavvy.com/signs/mp4/23/23389.mp4,non_youtube_source
+drink,17724,https://www.signingsavvy.com/signs/mp4/7/7796.mp4,non_youtube_source
+computer,69054,https://www.youtube.com/watch?v=YEFd7zsUNXU,[0;31mERROR:[0m [youtube] YEFd7zsUNXU: Video unavailable
+computer,12328,https://www.signingsavvy.com/signs/mp4/6/6326.mp4,non_youtube_source
+computer,12312,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/computer-2.mp4,non_youtube_source
+computer,12332,https://www.youtube.com/watch?v=lVo6MByRMHY,[0;31mERROR:[0m [youtube] lVo6MByRMHY: Video unavailable
+computer,12335,https://www.youtube.com/watch?v=vK4GwJaDcWU,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+computer,12336,https://www.youtube.com/watch?v=-wmqgdmwySo,[0;31mERROR:[0m [youtube] -wmqgdmwySo: Video unavailable
+computer,12311,https://media.spreadthesign.com/video/mp4/13/51378.mp4,non_youtube_source
+computer,12337,http://www.aslpro.com/main/c/computer.swf,non_youtube_source
+computer,12338,http://www.aslsearch.com/signs/videos/computer.mp4,non_youtube_source
+computer,12313,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/computer.mp4,non_youtube_source
+computer,12314,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/Computer%203-ZIm7kG5ie_M.mp4,non_youtube_source
+computer,12315,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/Computer%205-wOn7bu44o4s.mp4,non_youtube_source
+computer,12316,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Computer%201-_2YnCKHJy6U.mp4,non_youtube_source
+computer,12317,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Computer%202-_HHzYqXw-xU.mp4,non_youtube_source
+computer,12318,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Computer%204-1f6Cc5NXBgw.mp4,non_youtube_source
+computer,12319,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Republic%20of%20Congo-b6U1CIWIPIw.mp4,non_youtube_source
+computer,12320,https://media.asldeafined.com/vocabulary/1466901185.5915.mp4,non_youtube_source
+computer,67519,https://youtu.be/u1xoXux2NaE,[0;31mERROR:[0m [youtube] u1xoXux2NaE: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+computer,12321,https://www.handspeak.com/word/c/computer-arm2.mp4,non_youtube_source
+computer,12322,https://www.handspeak.com/word/c/computer-arm.mp4,non_youtube_source
+computer,12323,https://www.handspeak.com/word/c/computer-head.mp4,non_youtube_source
+computer,12324,https://www.handspeak.com/word/c/computer-old2.mp4,non_youtube_source
+computer,12326,https://www.signingsavvy.com/signs/mp4/6/6011.mp4,non_youtube_source
+computer,12327,https://www.signingsavvy.com/signs/mp4/6/6012.mp4,non_youtube_source
+before,05728,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Before%202-02xxXtC3G8c.mp4,non_youtube_source
+before,05747,https://www.youtube.com/watch?v=TQMe2WDz9QE,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+before,05748,http://www.aslpro.com/main/b/before.swf,non_youtube_source
+before,05749,http://www.aslsearch.com/signs/videos/before3.mp4,non_youtube_source
+before,05750,http://www.aslsearch.com/signs/videos/before.mp4,non_youtube_source
+before,05729,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Before-kM8O_piLegw.mp4,non_youtube_source
+before,05730,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Before-Se78WI3j-mI.mp4,non_youtube_source
+before,65167,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/BE/BEFORE-37.mp4,non_youtube_source
+before,05731,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Last-0SLfkAHELAs.mp4,non_youtube_source
+before,05732,https://media.asldeafined.com/vocabulary/1466681314.2550.mp4,non_youtube_source
+before,05733,https://media.asldeafined.com/vocabulary/1466681379.1244.mp4,non_youtube_source
+before,05734,https://media.asldeafined.com/vocabulary/1468755772.9751.mp4,non_youtube_source
+before,05735,https://www.handspeak.com/word/b/before-long.mp4,non_youtube_source
+before,05736,https://www.handspeak.com/word/b/before.mp4,non_youtube_source
+before,05727,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/before.mp4,non_youtube_source
+before,05737,https://www.handspeak.com/word/b/before-past.mp4,non_youtube_source
+before,05739,https://www.signingsavvy.com/signs/mp4/22/22829.mp4,non_youtube_source
+before,05740,https://www.signingsavvy.com/signs/mp4/22/22831.mp4,non_youtube_source
+before,05741,https://www.signingsavvy.com/signs/mp4/5/5971.mp4,non_youtube_source
+before,05742,https://www.signingsavvy.com/signs/mp4/6/6164.mp4,non_youtube_source
+before,05743,https://www.signingsavvy.com/signs/mp4/9/9194.mp4,non_youtube_source
+chair,68580,https://www.youtube.com/watch?v=j2hvnGiBrRI,[0;31mERROR:[0m [youtube] j2hvnGiBrRI: Video unavailable
+chair,09865,http://www.aslpro.com//main/c/chair_stacking.swf,non_youtube_source
+chair,09866,http://www.aslpro.com/main/c/chair.swf,non_youtube_source
+chair,09848,https://media.spreadthesign.com/video/mp4/13/74909.mp4,non_youtube_source
+chair,09867,http://www.aslpro.com//main/c/chair_wood.swf,non_youtube_source
+chair,09869,http://www.aslsearch.com/signs/videos/chair.mp4,non_youtube_source
+chair,09849,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/chair.mp4,non_youtube_source
+chair,09850,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Chair-mVdtJjs-_20.mp4,non_youtube_source
+chair,09851,https://media.asldeafined.com/vocabulary/1466729509.9229.mp4,non_youtube_source
+chair,65328,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/CH/CHAIR-378.mp4,non_youtube_source
+chair,09853,https://www.handspeak.com/word/c/chair.mp4,non_youtube_source
+chair,09854,https://www.signingsavvy.com/signs/mp4/7/7821.mp4,non_youtube_source
+chair,09856,https://www.youtube.com/watch?v=dXz1i9gTR4w,[0;31mERROR:[0m [youtube] dXz1i9gTR4w: Video unavailable
+chair,67483,https://youtu.be/K47c4lIJQvI,[0;31mERROR:[0m [youtube] K47c4lIJQvI: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+chair,09857,http://www.aslpro.com//main/c/chair_director.swf,non_youtube_source
+chair,09858,http://www.aslpro.com//main/c/chair_folding.swf,non_youtube_source
+chair,09859,http://www.aslpro.com//main/c/chair_lawn_folding.swf,non_youtube_source
+chair,09860,http://www.aslpro.com//main/c/chair_lawn.swf,non_youtube_source
+chair,09861,http://www.aslpro.com//main/c/chair_loveseat.swf,non_youtube_source
+chair,09862,http://www.aslpro.com//main/c/chair_recliner.swf,non_youtube_source
+chair,09863,http://www.aslpro.com//main/c/chair_rocking_1.swf,non_youtube_source
+go,69345,http://aslbricks.org/New/ASL-Videos/go.mp4,non_youtube_source
+go,68292,https://www.youtube.com/watch?v=7IkKMzvSsFM,[0;31mERROR:[0m [youtube] 7IkKMzvSsFM: Video unavailable
+go,24955,https://www.signingsavvy.com/signs/mp4/23/23400.mp4,non_youtube_source
+go,24956,https://www.signingsavvy.com/signs/mp4/23/23401.mp4,non_youtube_source
+go,24941,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/go.mp4,non_youtube_source
+go,24960,https://www.signingsavvy.com/signs/mp4/23/23517.mp4,non_youtube_source
+go,24961,https://www.signingsavvy.com/signs/mp4/23/23517.mp4,non_youtube_source
+go,24962,https://www.signingsavvy.com/signs/mp4/23/23519.mp4,non_youtube_source
+go,24965,https://www.youtube.com/watch?v=jknOnIhAbNo,[0;31mERROR:[0m [youtube] jknOnIhAbNo: Video unavailable
+go,24971,https://www.youtube.com/watch?v=ZyL9f_qoGug,[0;31mERROR:[0m [youtube] ZyL9f_qoGug: Video unavailable
+go,24972,http://www.aslpro.com/main/g/go.swf,non_youtube_source
+go,65824,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/GO/GO-469.mp4,non_youtube_source
+go,24973,http://www.aslsearch.com/signs/videos/go.mp4,non_youtube_source
+go,24943,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20go-c3j44FTrL9c.mp4,non_youtube_source
+go,24946,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20To%20Go-BeOwDK5YI0U.mp4,non_youtube_source
+go,24947,https://media.asldeafined.com/vocabulary/1468549286.5649.mp4,non_youtube_source
+go,24948,https://www.handspeak.com/word/g/go.mp4,non_youtube_source
+go,24940,https://media.spreadthesign.com/video/mp4/13/58507.mp4,non_youtube_source
+go,67715,https://youtu.be/QfVrSA3yrSc,[0;31mERROR:[0m [youtube] QfVrSA3yrSc: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+go,24950,https://www.handspeak.com/word/g/go-to2.mp4,non_youtube_source
+go,24951,https://www.handspeak.com/word/g/go-to.mp4,non_youtube_source
+go,24952,https://www.signingsavvy.com/signs/mp4/22/22235.mp4,non_youtube_source
+go,24954,https://www.signingsavvy.com/signs/mp4/23/23400.mp4,non_youtube_source
+clothes,68870,https://www.youtube.com/watch?v=RVnoNW53qFU,[0;31mERROR:[0m [youtube] RVnoNW53qFU: Video unavailable
+clothes,11327,http://www.aslpro.com//main/c/clothes.swf,non_youtube_source
+clothes,11328,http://www.aslpro.com//main/c/clothes_winter.swf,non_youtube_source
+clothes,11310,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/clothes.mp4,non_youtube_source
+clothes,11329,http://www.aslpro.com//main/c/clothes_womens.swf,non_youtube_source
+clothes,11330,http://www.aslsearch.com/signs/videos/clothes.mp4,non_youtube_source
+clothes,11311,https://media.asldeafined.com/vocabulary/1466899298.7370.mp4,non_youtube_source
+clothes,11312,https://www.handspeak.com/word/c/clothes.mp4,non_youtube_source
+clothes,11313,https://www.signingsavvy.com/signs/mp4/6/6566.mp4,non_youtube_source
+clothes,11309,https://media.spreadthesign.com/video/mp4/13/399310.mp4,non_youtube_source
+clothes,11317,http://www.aslpro.com//main/c/clothes_boys.swf,non_youtube_source
+clothes,11318,http://www.aslpro.com//main/c/clothes_designer.swf,non_youtube_source
+clothes,11319,http://www.aslpro.com//main/c/clothes_fall.swf,non_youtube_source
+clothes,11320,http://www.aslpro.com//main/c/clothes_girls.swf,non_youtube_source
+clothes,11321,http://www.aslpro.com//main/c/clothes_irregular.swf,non_youtube_source
+clothes,11322,http://www.aslpro.com//main/c/clothes_mens.swf,non_youtube_source
+clothes,11323,http://www.aslpro.com//main/c/clothes_petite.swf,non_youtube_source
+clothes,11324,http://www.aslpro.com//main/c/clothes_plus_size.swf,non_youtube_source
+clothes,11325,http://www.aslpro.com//main/c/clothes_spring.swf,non_youtube_source
+clothes,11326,http://www.aslpro.com//main/c/clothes_summer.swf,non_youtube_source
+who,69534,http://aslbricks.org/New/ASL-Videos/who.mp4,non_youtube_source
+who,68890,https://www.youtube.com/watch?v=SQUHKsHMUiw,[0;31mERROR:[0m [youtube] SQUHKsHMUiw: Video unavailable
+who,63241,http://www.aslpro.com/main/w/who.swf,non_youtube_source
+who,63242,http://www.aslsearch.com/signs/videos/who.mp4,non_youtube_source
+who,63226,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/who.mp4,non_youtube_source
+who,63227,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Who%202-P20hHY3qUEQ.mp4,non_youtube_source
+who,63228,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Who-rehp_kwiS-I.mp4,non_youtube_source
+who,63229,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Who-wmIY6Yo-vp8.mp4,non_youtube_source
+who,63230,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Who-xchfz0eTaP8.mp4,non_youtube_source
+who,63231,https://media.asldeafined.com/vocabulary/1468928348.68.mp4,non_youtube_source
+who,66778,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/WH/WHO-1430.mp4,non_youtube_source
+who,63232,https://media.asldeafined.com/vocabulary/1539176590.1089.mp4,non_youtube_source
+who,63233,https://www.handspeak.com/word/w/who.mp4,non_youtube_source
+who,63234,https://www.handspeak.com/word/w/who-old.mp4,non_youtube_source
+who,66779,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/WH/WHO-2236.mp4,non_youtube_source
+who,66780,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/WH/WHO-2283.mp4,non_youtube_source
+who,63225,https://media.spreadthesign.com/video/mp4/13/51811.mp4,non_youtube_source
+who,67066,https://youtu.be/gDkZ2Zn3Sjg,[0;31mERROR:[0m [youtube] gDkZ2Zn3Sjg: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+who,63236,https://www.signingsavvy.com/signs/mp4/9/9019.mp4,non_youtube_source
+who,63237,https://www.signingsavvy.com/signs/mp4/9/9020.mp4,non_youtube_source
+who,63238,https://www.youtube.com/watch?v=dnDu1DxXWo4,[0;31mERROR:[0m [youtube] dnDu1DxXWo4: Video unavailable
+candy,08909,https://www.youtube.com/watch?v=PPmQd2zWdP0,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+candy,68018,https://www.youtube.com/watch?v=LMQ4kaHPS48,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+candy,70326,https://www.youtube.com/watch?v=pc0-gVEETVg,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+candy,68790,https://www.youtube.com/watch?v=PfobLrBH5G8,[0;31mERROR:[0m [youtube] PfobLrBH5G8: Video unavailable
+candy,08928,http://www.aslpro.com/main/c/candy.swf,non_youtube_source
+candy,08929,http://www.aslsearch.com/signs/videos/candy.mp4,non_youtube_source
+candy,08916,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/candy.mp4,non_youtube_source
+candy,08917,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Candy%2C%20It%27s%20Nothing%202-dsVi-FR4eBg.mp4,non_youtube_source
+candy,08918,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Candy%2C%20It%27s%20Nothing-YX3NQ7iEwiE.mp4,non_youtube_source
+candy,08919,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Candy-v1iNoQ1DZ7c.mp4,non_youtube_source
+candy,08920,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Cute-Dl2ekdgVRTg.mp4,non_youtube_source
+candy,08921,https://media.asldeafined.com/vocabulary/1471144833.8086.mp4,non_youtube_source
+candy,08922,https://www.handspeak.com/word/c/candy-sweet.mp4,non_youtube_source
+candy,08923,https://www.handspeak.com/word/c/candy-usa.mp4,non_youtube_source
+candy,65298,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/CA/CANDY_1-66.mp4,non_youtube_source
+candy,08924,https://www.signingsavvy.com/signs/mp4/6/6123.mp4,non_youtube_source
+candy,65299,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/CA/CANDY_1-67.mp4,non_youtube_source
+candy,65300,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/CA/CANDY_2-1014.mp4,non_youtube_source
+candy,08915,https://media.spreadthesign.com/video/mp4/13/51294.mp4,non_youtube_source
+candy,67468,https://youtu.be/kymMYu5qPhY,[0;31mERROR:[0m [youtube] kymMYu5qPhY: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+candy,67470,https://youtu.be/xK2QEO7Xld4,[0;31mERROR:[0m [youtube] xK2QEO7Xld4: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+candy,08925,https://www.signingsavvy.com/signs/mp4/7/7906.mp4,non_youtube_source
+candy,08926,https://www.youtube.com/watch?v=EfJ4xLiX5IA,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+cousin,65415,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/CO/COUSIN-1171.mp4,non_youtube_source
+cousin,68592,https://www.youtube.com/watch?v=jC6sHiZBEyI,[0;31mERROR:[0m [youtube] jC6sHiZBEyI: Video unavailable
+cousin,13647,http://www.aslsearch.com/signs/videos/cousin3.mp4,non_youtube_source
+cousin,13648,http://www.aslsearch.com/signs/videos/cousin.mp4,non_youtube_source
+cousin,13631,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/cousin-female.mp4,non_youtube_source
+cousin,13632,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/cousin-male.mp4,non_youtube_source
+cousin,13633,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Cousin-WACMzmRGgY8.mp4,non_youtube_source
+cousin,13634,https://media.asldeafined.com/vocabulary/1466904377.9296.mp4,non_youtube_source
+cousin,13635,https://media.asldeafined.com/vocabulary/1466904400.1624.mp4,non_youtube_source
+cousin,13636,https://media.asldeafined.com/vocabulary/1539177107.4884.mp4,non_youtube_source
+cousin,13637,https://www.handspeak.com/word/c/cousin-female.mp4,non_youtube_source
+cousin,13638,https://www.handspeak.com/word/c/cousin-male.mp4,non_youtube_source
+cousin,13630,https://media.spreadthesign.com/video/mp4/13/47501.mp4,non_youtube_source
+cousin,13639,https://www.handspeak.com/word/c/cousin.mp4,non_youtube_source
+cousin,67535,https://youtu.be/mBNbzPNTVqk,[0;31mERROR:[0m [youtube] mBNbzPNTVqk: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+cousin,13640,https://www.signingsavvy.com/signs/mp4/6/6148.mp4,non_youtube_source
+cousin,13641,https://www.signingsavvy.com/signs/mp4/6/6150.mp4,non_youtube_source
+cousin,13642,https://www.signingsavvy.com/signs/mp4/6/6568.mp4,non_youtube_source
+cousin,13643,https://www.youtube.com/watch?v=e9-jd3sf6us,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+cousin,13644,http://www.aslpro.com/main/c/cousin_female.swf,non_youtube_source
+cousin,13645,http://www.aslpro.com/main/c/cousin_male.swf,non_youtube_source
+cousin,13646,http://www.aslsearch.com/signs/videos/cousin2.mp4,non_youtube_source
+deaf,14855,https://www.youtube.com/watch?v=ChIupJBcxjs,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+deaf,70015,https://www.youtube.com/watch?v=25ymRY7hbjs,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+deaf,68586,https://www.youtube.com/watch?v=J9hiREjgVe0,[0;31mERROR:[0m [youtube] J9hiREjgVe0: Video unavailable
+deaf,68033,https://www.youtube.com/watch?v=Qvn5RGyb0po,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+deaf,14899,https://www.youtube.com/watch?v=sP4e9vRUCYM,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+deaf,14900,https://www.youtube.com/watch?v=YsLUNOu9jXU,[0;31mERROR:[0m [youtube] YsLUNOu9jXU: Video unavailable
+deaf,14882,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/deaf.mp4,non_youtube_source
+deaf,14901,http://www.aslpro.com/main/d/deaf_1.swf,non_youtube_source
+deaf,14903,http://www.aslsearch.com/signs/videos/deaf.mp4,non_youtube_source
+deaf,14883,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Deaf%202-1tMYCoZB0lE.mp4,non_youtube_source
+deaf,14884,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Deaf%202-VoHLEG8FIH4.mp4,non_youtube_source
+deaf,14885,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Deaf-bHRhz2geOTA.mp4,non_youtube_source
+deaf,14886,https://signstock.blob.core.windows.net/signschool/videos/SignSchool%20Deaf.mp4,non_youtube_source
+deaf,65445,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/DE/DEAF-103.mp4,non_youtube_source
+deaf,14887,https://media.asldeafined.com/vocabulary/1466906743.302.mp4,non_youtube_source
+deaf,14888,https://media.asldeafined.com/vocabulary/1522766619.2346.mp4,non_youtube_source
+deaf,14889,https://www.handspeak.com/word/d/deaf2.mp4,non_youtube_source
+deaf,14891,https://www.handspeak.com/word/d/deaf.mp4,non_youtube_source
+deaf,14893,https://www.signingsavvy.com/signs/mp4/23/23016.mp4,non_youtube_source
+deaf,14894,https://www.signingsavvy.com/signs/mp4/23/23017.mp4,non_youtube_source
+deaf,14895,https://www.youtube.com/watch?v=5Dr7V1fbTFU,[0;31mERROR:[0m [youtube] 5Dr7V1fbTFU: Video unavailable
+deaf,14896,https://www.youtube.com/watch?v=IgT0jDp56ZM,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+deaf,14898,https://www.youtube.com/watch?v=ofL3HMkLDOc,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+fine,65717,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/FI/FINE-455.mp4,non_youtube_source
+fine,68048,https://www.youtube.com/watch?v=Yey5VEZE-_g,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+fine,21885,https://www.youtube.com/watch?v=IuBUE7SH1Wk,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+fine,21886,https://www.youtube.com/watch?v=OHHKerxHJjQ,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+fine,21887,https://www.youtube.com/watch?v=YSTnrscx1UY,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+fine,21888,http://www.aslpro.com/main/f/fine.swf,non_youtube_source
+fine,21870,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/fine2.mp4,non_youtube_source
+fine,21889,http://www.aslpro.com//main/f/fine_ticket.swf,non_youtube_source
+fine,21890,http://www.aslsearch.com/signs/videos/cost.mp4,non_youtube_source
+fine,21891,http://www.aslsearch.com/signs/videos/fine.mp4,non_youtube_source
+fine,21871,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/fine.mp4,non_youtube_source
+fine,21872,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20fine5-4SzwErJNYTc.mp4,non_youtube_source
+fine,21869,https://media.spreadthesign.com/video/mp4/13/92669.mp4,non_youtube_source
+fine,21874,https://media.asldeafined.com/vocabulary/1468494312.7752.mp4,non_youtube_source
+fine,21875,https://www.handspeak.com/word/f/fine-charge.mp4,non_youtube_source
+fine,21876,https://www.handspeak.com/word/f/fine-good2.mp4,non_youtube_source
+fine,21878,https://www.signingsavvy.com/signs/mp4/14/14347.mp4,non_youtube_source
+fine,67660,https://youtu.be/2RLybfKx4Js,[0;31mERROR:[0m [youtube] 2RLybfKx4Js: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+fine,67659,https://youtu.be/lTp1ICCGCxA,[0;31mERROR:[0m [youtube] lTp1ICCGCxA: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+fine,21883,https://www.signingsavvy.com/signs/mp4/6/6355.mp4,non_youtube_source
+fine,21884,https://www.youtube.com/watch?v=atyYSgDudAU,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+help,27194,https://www.youtube.com/watch?v=SiBub8VD5wo,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+help,69364,http://aslbricks.org/New/ASL-Videos/help.mp4,non_youtube_source
+help,27219,https://www.youtube.com/watch?v=RStYX5OXPjE,[0;31mERROR:[0m [youtube] RStYX5OXPjE: Video unavailable
+help,27220,http://www.aslpro.com/main/h/help.swf,non_youtube_source
+help,27221,http://www.aslsearch.com/signs/videos/help.mp4,non_youtube_source
+help,27206,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/help.mp4,non_youtube_source
+help,27207,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Stamp%2C%20Help-2bSAr25HPXY.mp4,non_youtube_source
+help,27208,https://media.asldeafined.com/vocabulary/1468580671.3652.mp4,non_youtube_source
+help,27209,https://media.asldeafined.com/vocabulary/1471136062.8464.mp4,non_youtube_source
+help,27210,https://www.handspeak.com/word/h/help2.mp4,non_youtube_source
+help,27211,https://www.handspeak.com/word/h/help-me.mp4,non_youtube_source
+help,27212,https://www.handspeak.com/word/h/help.mp4,non_youtube_source
+help,65890,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/HE/HELP-2562.mp4,non_youtube_source
+help,27213,https://www.signingsavvy.com/signs/mp4/23/23431.mp4,non_youtube_source
+help,27214,https://www.signingsavvy.com/signs/mp4/5/5871.mp4,non_youtube_source
+help,65891,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/HE/HELP-2563.mp4,non_youtube_source
+help,65889,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/HE/HELP-483.mp4,non_youtube_source
+help,67757,https://youtu.be/OWXmFhatan8,[0;31mERROR:[0m [youtube] OWXmFhatan8: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+help,27215,https://www.signingsavvy.com/signs/mp4/6/6389.mp4,non_youtube_source
+help,27216,https://www.signingsavvy.com/signs/mp4/9/9918.mp4,non_youtube_source
+help,27217,https://www.signingsavvy.com/signs/mp4/9/9936.mp4,non_youtube_source
+help,27218,https://www.youtube.com/watch?v=l31UXgChCS4,[0;31mERROR:[0m [youtube] l31UXgChCS4: Video unavailable
+no,38482,https://www.youtube.com/watch?v=1_jXxjd0lKE,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+no,69411,http://aslbricks.org/New/ASL-Videos/no.mp4,non_youtube_source
+no,68406,https://www.youtube.com/watch?v=Dd95RFhtSs4,[0;31mERROR:[0m [youtube] Dd95RFhtSs4: Video unavailable
+no,38540,https://www.youtube.com/watch?v=pkzfT9cYvH0,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+no,38541,https://www.youtube.com/watch?v=QJXKaOSyl4o,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+no,38542,http://www.aslpro.com/main/n/no.swf,non_youtube_source
+no,38525,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/no.mp4,non_youtube_source
+no,38544,http://www.aslsearch.com/signs/videos/no.mp4,non_youtube_source
+no,38527,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20No-hwa_U71nr74.mp4,non_youtube_source
+no,38529,https://media.asldeafined.com/vocabulary/1468719269.5533.mp4,non_youtube_source
+no,38530,https://media.asldeafined.com/vocabulary/1522767129.7038.mp4,non_youtube_source
+no,38531,https://www.handspeak.com/word/n/no.mp4,non_youtube_source
+no,38532,https://www.signingsavvy.com/signs/mp4/23/23547.mp4,non_youtube_source
+no,38533,https://www.signingsavvy.com/signs/mp4/23/23949.mp4,non_youtube_source
+no,66183,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/NO/NO-512.mp4,non_youtube_source
+no,38524,https://media.spreadthesign.com/video/mp4/13/48823.mp4,non_youtube_source
+no,67934,https://youtu.be/jGsh6zd3eUQ,[0;31mERROR:[0m [youtube] jGsh6zd3eUQ: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+no,38534,https://www.signingsavvy.com/signs/mp4/6/6400.mp4,non_youtube_source
+no,38536,https://www.youtube.com/watch?v=lgNwgl10VSg,[0;31mERROR:[0m [youtube] lgNwgl10VSg: Video unavailable
+no,38538,https://www.youtube.com/watch?v=mskmnqYYsGw,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+thin,57948,https://www.signingsavvy.com/signs/mp4/22/22387.mp4,non_youtube_source
+thin,57949,https://www.signingsavvy.com/signs/mp4/22/22387.mp4,non_youtube_source
+thin,57950,https://www.youtube.com/watch?v=5IGeT5NK79A,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+thin,57952,http://www.aslpro.com/main/t/thin.swf,non_youtube_source
+thin,57934,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/thin-2.mp4,non_youtube_source
+thin,57953,http://www.aslsearch.com/signs/videos/skinny.mp4,non_youtube_source
+thin,57935,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/thin.mp4,non_youtube_source
+thin,57936,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Thin%202-aLghoMT6IhA.mp4,non_youtube_source
+thin,57937,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Thin%202-cXEknONHNEc.mp4,non_youtube_source
+thin,66606,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/TH/THIN-2192.mp4,non_youtube_source
+thin,57939,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Thin-5G1gWM4HnBI.mp4,non_youtube_source
+thin,57940,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Thin-85Xp1i_NN-E.mp4,non_youtube_source
+thin,57941,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Thin-fTYMARYgieE.mp4,non_youtube_source
+thin,57942,https://media.asldeafined.com/vocabulary/1468944700.6887.mp4,non_youtube_source
+thin,66607,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/TH/THIN-2465.mp4,non_youtube_source
+thin,57933,https://media.spreadthesign.com/video/mp4/13/50888.mp4,non_youtube_source
+thin,67299,https://youtu.be/LCJYxgYwsVE,[0;31mERROR:[0m [youtube] LCJYxgYwsVE: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+thin,57943,https://media.asldeafined.com/vocabulary/1546575308.9841.mp4,non_youtube_source
+thin,57944,https://www.handspeak.com/word/t/thin2.mp4,non_youtube_source
+thin,57945,https://www.handspeak.com/word/t/thin.mp4,non_youtube_source
+thin,57947,https://www.signingsavvy.com/signs/mp4/22/22386.mp4,non_youtube_source
+walk,62152,https://www.youtube.com/watch?v=A5dihMAjeTE,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+walk,68852,https://www.youtube.com/watch?v=r9Rten33zC8,[0;31mERROR:[0m [youtube] r9Rten33zC8: Video unavailable
+walk,68918,https://www.youtube.com/watch?v=tRJ29Rh8pGg,[0;31mERROR:[0m [youtube] tRJ29Rh8pGg: Video unavailable
+walk,62173,https://www.youtube.com/watch?v=xFxoieTtJlA,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+walk,62174,http://www.aslpro.com/main/w/walk.swf,non_youtube_source
+walk,62175,http://www.aslsearch.com/signs/videos/walk.mp4,non_youtube_source
+walk,62159,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/walk.mp4,non_youtube_source
+walk,62160,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Walk%202-lSM2XoWrTUY.mp4,non_youtube_source
+walk,62163,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Walk-MyDb3_nPts4.mp4,non_youtube_source
+walk,62164,https://media.asldeafined.com/vocabulary/1468926910.5698.mp4,non_youtube_source
+walk,62165,https://www.handspeak.com/word/w/walk2.mp4,non_youtube_source
+walk,66743,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/WA/WALK-1407.mp4,non_youtube_source
+walk,62166,https://www.handspeak.com/word/w/walk.mp4,non_youtube_source
+walk,66742,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/WA/WALK-314.mp4,non_youtube_source
+walk,62158,https://media.spreadthesign.com/video/mp4/13/50935.mp4,non_youtube_source
+walk,67036,https://youtu.be/hhgODkjRmcg,[0;31mERROR:[0m [youtube] hhgODkjRmcg: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+walk,62168,https://www.signingsavvy.com/signs/mp4/23/23053.mp4,non_youtube_source
+walk,62169,https://www.signingsavvy.com/signs/mp4/23/23054.mp4,non_youtube_source
+walk,62170,https://www.signingsavvy.com/signs/mp4/9/9209.mp4,non_youtube_source
+walk,62171,https://www.youtube.com/watch?v=5iv2XtBzogU,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+walk,62172,https://www.youtube.com/watch?v=U32Kznk2a70,[0;31mERROR:[0m [youtube] U32Kznk2a70: Video unavailable
+year,64201,https://www.youtube.com/watch?v=BRO-oYGV224,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+year,64211,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Year-8JUNM67_g9g.mp4,non_youtube_source
+year,68416,https://www.youtube.com/watch?v=DnDbjT1fq8I,[0;31mERROR:[0m [youtube] DnDbjT1fq8I: Video unavailable
+year,68190,https://www.youtube.com/watch?v=dsuL3WA2Krw,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+year,70306,https://www.youtube.com/watch?v=pc0-gVEETVg,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+year,68992,https://www.youtube.com/watch?v=w9jgHLG_4ow,[0;31mERROR:[0m [youtube] w9jgHLG_4ow: Video unavailable
+year,64223,http://www.aslpro.com/main/y/year.swf,non_youtube_source
+year,64224,http://www.aslsearch.com/signs/videos/year.mp4,non_youtube_source
+year,64210,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/year.mp4,non_youtube_source
+year,64212,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Year-VAtU8WanjmE.mp4,non_youtube_source
+year,66818,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/YE/YEAR-1469.mp4,non_youtube_source
+year,64213,https://media.asldeafined.com/vocabulary/1468774917.4615.mp4,non_youtube_source
+year,66816,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/YE/YEAR-656.mp4,non_youtube_source
+year,64209,https://media.spreadthesign.com/video/mp4/13/51103.mp4,non_youtube_source
+year,64215,https://www.handspeak.com/word/y/year-inf.mp4,non_youtube_source
+year,64216,https://www.handspeak.com/word/y/year.mp4,non_youtube_source
+year,67012,https://youtu.be/21Naa_OgS4A,[0;31mERROR:[0m [youtube] 21Naa_OgS4A: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+year,64217,https://www.handspeak.com/word/y/years.mp4,non_youtube_source
+year,64219,https://www.signingsavvy.com/signs/mp4/7/7723.mp4,non_youtube_source
+year,64218,https://www.signingsavvy.com/signs/mp4/7/7228.mp4,non_youtube_source
+year,64221,https://www.youtube.com/watch?v=jw_R6ttIrgg,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+year,64222,https://www.youtube.com/watch?v=zTIJAgTai40,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+yes,64275,https://www.youtube.com/watch?v=BRO-oYGV224,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+yes,69546,http://aslbricks.org/New/ASL-Videos/yes.mp4,non_youtube_source
+yes,64287,https://media.asldeafined.com/vocabulary/1468774983.6377.mp4,non_youtube_source
+yes,64290,https://www.handspeak.com/word/y/yes.mp4,non_youtube_source
+yes,64284,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Yes-Kg0VRsnehgQ.mp4,non_youtube_source
+yes,64291,https://www.signingsavvy.com/signs/mp4/23/23544.mp4,non_youtube_source
+yes,64292,https://www.signingsavvy.com/signs/mp4/23/23545.mp4,non_youtube_source
+yes,64293,https://www.signingsavvy.com/signs/mp4/23/23546.mp4,non_youtube_source
+yes,64294,https://www.youtube.com/watch?v=0usayvOXzHo,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+yes,64295,https://www.youtube.com/watch?v=3J2KaRL9i_Q,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+yes,64296,https://www.youtube.com/watch?v=gpNDuOwyW7Q,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+yes,66820,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/YE/YES-1472.mp4,non_youtube_source
+yes,64297,https://www.youtube.com/watch?v=JLNxO35tB-U,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+yes,64280,https://media.spreadthesign.com/video/mp4/13/485639.mp4,non_youtube_source
+yes,64298,https://www.youtube.com/watch?v=wc2A8AZepy4,[0;31mERROR:[0m [youtube] wc2A8AZepy4: Video unavailable
+yes,64299,http://www.aslpro.com/main/y/yes.swf,non_youtube_source
+yes,64300,http://www.aslsearch.com/signs/videos/yes.mp4,non_youtube_source
+yes,64281,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/yes.mp4,non_youtube_source
+yes,64288,https://media.asldeafined.com/vocabulary/1522767427.6654.mp4,non_youtube_source
+yes,64289,https://www.handspeak.com/word/y/yes-fs.mp4,non_youtube_source
+yes,64283,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Yes-IIWhF2S6saQ.mp4,non_youtube_source
+all,01912,https://www.youtube.com/watch?v=jPn0FQxkdBc,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+all,69206,http://aslbricks.org/New/ASL-Videos/all.mp4,non_youtube_source
+all,68720,https://www.youtube.com/watch?v=My4w56H6qwk,[0;31mERROR:[0m [youtube] My4w56H6qwk: Video unavailable
+all,02002,http://www.aslpro.com/main/a/all.swf,non_youtube_source
+all,02003,http://www.aslsearch.com/signs/videos/all.mp4,non_youtube_source
+all,01987,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/all.mp4,non_youtube_source
+all,01988,https://media.asldeafined.com/vocabulary/1466172884.2656.mp4,non_youtube_source
+all,01989,https://www.handspeak.com/word/a/all.mp4,non_youtube_source
+all,01990,https://www.handspeak.com/word/a/all-you.mp4,non_youtube_source
+all,01991,https://www.signingsavvy.com/signs/mp4/22/22936.mp4,non_youtube_source
+all,01992,https://www.signingsavvy.com/signs/mp4/22/22937.mp4,non_youtube_source
+all,65043,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/AL/ALL-11.mp4,non_youtube_source
+all,01995,https://www.youtube.com/watch?v=0DgYClc0e-E,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+all,01986,https://media.spreadthesign.com/video/mp4/13/244016.mp4,non_youtube_source
+all,67356,https://youtu.be/-lxp0xh1smo,[0;31mERROR:[0m [youtube] -lxp0xh1smo: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+all,01996,https://www.youtube.com/watch?v=BEfH2a6OfRA,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+all,01997,https://www.youtube.com/watch?v=fE1BI5KxKJM,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+all,01998,https://www.youtube.com/watch?v=iERRGfH_giQ,[0;31mERROR:[0m [youtube] iERRGfH_giQ: Video unavailable
+all,01999,https://www.youtube.com/watch?v=k3c4uVHBFR4,[0;31mERROR:[0m [youtube] k3c4uVHBFR4: Video unavailable
+black,69236,http://aslbricks.org/New/ASL-Videos/black.mp4,non_youtube_source
+black,68230,https://www.youtube.com/watch?v=2YRASxmXLD0,[0;31mERROR:[0m [youtube] 2YRASxmXLD0: Video unavailable
+black,70244,https://www.youtube.com/watch?v=WprUBqi3iBc,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+black,06472,https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/black.mp4,non_youtube_source
+black,06473,https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Black-Mr3gdFh3A28.mp4,non_youtube_source
+black,06474,https://media.asldeafined.com/vocabulary/1466682549.1836.mp4,non_youtube_source
+black,06475,https://www.handspeak.com/word/b/black.mp4,non_youtube_source
+black,06476,https://www.signingsavvy.com/signs/mp4/6/6787.mp4,non_youtube_source
+black,06477,https://www.signingsavvy.com/signs/mp4/7/7145.mp4,non_youtube_source
+black,06478,https://www.signingsavvy.com/signs/mp4/8/8384.mp4,non_youtube_source
+black,06480,https://www.youtube.com/watch?v=DQdDGulGFwc,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+black,65200,https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/BL/BLACK-415.mp4,non_youtube_source
+black,06471,https://media.spreadthesign.com/video/mp4/13/357947.mp4,non_youtube_source
+black,67414,https://youtu.be/kCT-we5dguI,[0;31mERROR:[0m [youtube] kCT-we5dguI: Private video. Sign in if you've been granted access to this video. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+black,06481,https://www.youtube.com/watch?v=HoDXS3W8lEM,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+black,06483,https://www.youtube.com/watch?v=O5_4x8p5t4U,[0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+black,06484,https://www.youtube.com/watch?v=TLoZKdMeA8w,[0;31mERROR:[0m [youtube] TLoZKdMeA8w: Video unavailable
+black,06485,http://www.aslpro.com/main/b/black.swf,non_youtube_source
+black,06486,http://www.aslsearch.com/signs/videos/black.mp4,non_youtube_source
